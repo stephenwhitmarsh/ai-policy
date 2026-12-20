@@ -1,0 +1,184 @@
+% \usepackage[showframe=false,twoside,headheight=0cm,outer=3cm,inner=3cm, bottom=2cm, marginparwidth=3cm, marginparsep=3mm]{geometry}
+
+
+%% Font
+\renewcommand{\familydefault}{\sfdefault} % sans-serif
+\newcommand{\hscale}{0.8}
+\newcommand{\wscale}{1}
+
+%% Shortcuts
+\newcommand{\institute}{Paris Brain Institute\xspace}
+\newcommand{\datacenter}{Center of Data Science and AI\xspace}
+\newcommand{\dac}{Data Analysis Core\xspace}
+\newcommand{\lucca}{\href{https://icm.ilucca.net/}{Lucca}\xspace}
+\newcommand{\timmi}{\href{https://icm.ilucca.net/timmi-absences/leave-request}{Timmi}\xspace}
+\newcommand{\cleemy}{\href{https://icm.ilucca.net/cleemy-expenses/5/expenses}{Cleemy}\xspace}
+\newcommand{\om}{Stephen Whitmarsh\xspace}
+
+%% Colors
+\usepackage{xcolor}
+\definecolor{blue}{HTML}{281E78}
+\definecolor{orange}{HTML}{FA4616}
+\definecolor{magenta}{HTML}{83C491}
+%% packages
+\usepackage{wrapfig}
+\usepackage{lmodern}
+\usepackage[backend=biber,style=apa,natbib=true,]{biblatex} % \usepackage{natbib} % required for apa-good.bst % \usepackage[style=apa,backend=biber]{biblatex}
+\usepackage[english]{babel}
+\usepackage[mode=buildnew]{standalone}
+\usepackage{epigraph}
+\usepackage{amssymb}
+\usepackage[colorlinks]{hyperref}
+\usepackage[nospace]{varioref}
+\usepackage{amsmath}
+\usepackage[noabbrev]{cleveref} %dont abbrviate references
+\usepackage[official]{eurosym} 
+\usepackage{xspace}
+\usepackage{siunitx}
+\usepackage{lipsum}
+\usepackage[super]{nth}
+%% To deal with complict with package chronology
+\NewCommandCopy{\siunit}{\unit} 
+\let\unit\relax
+%%
+% \usepackage[super]{nth}
+\usepackage{pdfpages} %include pdf sheets
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{comment}
+\usepackage{epigraph}
+\usepackage{booktabs} % for nice tables
+\usepackage{paralist} % for compact lists
+\usepackage{imakeidx}
+\usepackage{marginnote}
+% \usepackage[toc]{glossaries}
+\usepackage[page,toc,titletoc,title]{appendix}
+\usepackage{tocloft}
+\usepackage[parfill]{parskip} % must be loaded after tocloft to prevent error
+\usepackage{verbatim}
+\usepackage{ffcode}
+\usepackage{hyperref}
+\usepackage{xurl} % let long URLs (e.g. bibliography links) break at any character instead of overflowing the margin
+\usepackage{geometry}
+\usepackage{enumitem}
+\setitemize{itemsep=0pt}
+\usepackage{subcaption}
+\usepackage{titling}
+\usepackage{smartdiagram}
+\usepackage[font=small,labelfont=bf]{caption}
+\renewcommand\maketitlehooka{\null\mbox{}\vfill}
+\renewcommand\maketitlehookd{\vfill\null}
+\usepackage{ifsym}
+% add emojis but use LuaLatex as compiler
+% \usepackage{emoji}
+
+% add glossary
+\usepackage[acronym]{glossaries}
+\makeglossaries
+\input{glossary}
+\renewcommand{\glossaryentrynumbers}[1]{\textcolor{orange}{#1}}
+
+%% figure headers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead{}
+\fancyfoot{}
+\renewcommand{\footrulewidth}{0.5pt}% default is 0pt
+\fancyfoot[LE,RO]{\thepage}  % left foot on Even pages, right foot on Odd
+
+% \cfoot{\includegraphics[width=0.1\headwidth]{logoDAC}}
+% \fancyfoot[R]{\includegraphics[height=1cm]{logoDAC}}
+% \makeatletter
+%     \def\footrule{{\if@fancyplain\let\footrulewidth\plainfootrulewidth\fi
+% \fancyhead[L]{\includegraphics[width=1cm,height=1.5cm]{logosmall.jpg} 
+% \lfoot{\raisebox{0cm}{\includegraphics[width=2cm]{images/logoDAC.jpg}}}
+
+% tips and important boxes
+\usepackage{tcolorbox}
+\newtcolorbox{importantbox}{colback=orange!10!white,colframe=orange!100!black,coltext=blue,fonttitle=\bfseries,title=Important}
+\newcommand{\important}[1]{\begin{importantbox}#1\end{importantbox}}
+\newtcolorbox{tipbox}{colback=blue!10!white,colframe=blue!100!blue,coltext=blue,fonttitle=\bfseries,title=Tip}
+\newcommand{\tip}[1]{\begin{tipbox}#1\end{tipbox}}
+
+% Font-size adapted inline graphics
+\newlength\myheight
+\newlength\mydepth
+\settototalheight\myheight{Xygp}
+\settodepth\mydepth{Xygp}
+\setlength\fboxsep{0pt}
+\newcommand*\inlinegraphics[1]{%
+  \settototalheight\myheight{Xygp}%
+  \settodepth\mydepth{Xygp}%
+  \raisebox{-\mydepth}{\includegraphics[height=\myheight]{#1}}%
+}
+
+% inline flags
+\newcommand{\fr}{\inlinegraphics{Flag_of_France}\xspace}
+\newcommand{\eng}{\inlinegraphics{Flag_of_the_United_Kingdom}\xspace}
+\newcommand{\dz}{\inlinegraphics{Flag_of_Algeria}\xspace}
+
+% metro symbols
+% \newcommand*\metro{%
+%   \tikz%
+%       \node[shape=circle,draw=blue,thick,inner sep=1pt] {M};
+%   }%
+
+
+% \newcommand*\ratpline[1]{%
+%   \tikz[baseline]{%
+%     \ifnum#1=6
+%       \node[shape=circle,draw=magenta, fill=magenta,inner sep=1pt,baseline] (char) {#1};
+%     \else
+%       \node[inner sep=0pt,outer sep=0pt,baseline] (char) {}; % dummy node
+%     \fi
+%   }%
+% }
+        
+% change color of \verb
+\usepackage{newverbs}
+\renewcommand{\verb}{\collectverb{\color{orange}}}
+
+% format TOC
+\usepackage{csquotes}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=orange,
+    filecolor=magenta,      
+    urlcolor=orange,
+}
+
+% % sample lines in text
+% \captionsetup{labelfont=sc,labelsep=period}
+\usepackage{tikz}
+% \usepackage{mdframed}
+\DeclareRobustCommand\sampleline[1]{%
+  \tikz\draw[#1] (0,0) (0,\the\dimexpr\fontdimen22\textfont2\relax)
+  -- (2em,\the\dimexpr\fontdimen22\textfont2\relax);%
+}
+
+% set default font color
+\makeatletter
+\newcommand{\globalcolor}[1]{%
+  \color{#1}\global\let\default@color\current@color
+}
+\makeatother
+\AtBeginDocument{\globalcolor{blue}}
+
+% set color of numbers of sections
+\renewcommand\thesection{\color{orange}\arabic{section}}
+
+% set color of references
+\hypersetup{citecolor=orange}
+
+% new emphasis
+\newcommand{\extra}[1]{\textbf{\textcolor{orange}{#1}}}
+
+% set images path
+\graphicspath{{./images/}{./tikz/}}
+
+
+
+\makeindex
+

@@ -1,0 +1,50 @@
+\chapter{FAIR-enabling policy checklist}
+\label{app:fair-checklist}
+
+The FAIRsFAIR project's \textit{FAIR-enabling Data Policy Checklist} rates a policy's elements as green, where the element is FAIR-enabling and clear, yellow, where it enables FAIR to some degree but lacks rigour or clarity, or red, where it is not addressed or does not enable FAIR practice \parencite{fair_checklist2022}. The checklist was written for data-sharing policies, and several of its elements belong to ICM's institute-wide Data Policy \parencite{icm_datapolicy} rather than this AI-use policy, which is applied here regardless since the FAIRsFAIR authors intended it as a general assessment tool for policymakers. Where an element is already covered by the Data Policy, this policy is scored on whether it correctly points there rather than on repeating that policy's content. The checklist frames one of its two costs elements around funding bodies specifically. The \dac{} is not a funding body, but reflecting on the cost of implementing this policy is useful regardless of who formally holds that role, so both costs elements are scored below.
+
+\section*{Context}
+
+\begin{description}
+\item[Title of the policy] \textbf{Green.} The title, ``AI Policy: Responsible use of artificial intelligence,'' together with the \dac{} and \institute{} byline on the title page, names both the team and the subject clearly.
+\item[Year the policy was introduced] \textbf{Yellow.} The policy commits to review at least once a year (Section~\ref{sec:intro}), but as a draft awaiting approval it does not yet state the date it came into effect. This should move to green once the ``Approved'' date on the title page is filled in.
+\item[Persistent identifier of the policy document] \textbf{Red.} The policy has no DOI or other persistent identifier.
+\item[Policy is registered] \textbf{Red.} The policy is not registered with FAIRsharing or a similar registry.
+\item[Availability of the policy] \textbf{Red.} The policy currently circulates only within the team as an internal draft, rather than being openly published online. This may be the right choice for an internal team policy rather than a public data policy, and is worth a deliberate decision rather than an oversight.
+\end{description}
+
+\section*{Content}
+
+\begin{description}
+\item[Definition of research data] \textbf{Red.} The policy defines several specific data categories relevant to AI risk, including special-category, anonymised, and pseudonymised data (Section~\ref{sec:data}), but does not define ``research data'' as a general term. Neither, in fact, does ICM's own Data Policy, which applies to ``all research data'' without formally defining the phrase \parencite{icm_datapolicy}.
+\item[Metadata sharing] \textbf{Red.} Not addressed here. ICM's Data Policy requires metadata to be created as soon as the first data are generated \parencite{icm_datapolicy}, but this AI-use policy does not repeat that requirement.
+\item[Data Availability Statement] \textbf{Red.} Not addressed.
+\item[Intellectual property] \textbf{Red.} Not addressed beyond a passing reference to authorship and copyright (Section~\ref{sec:writing}). ICM's Data Policy covers IP and commercial exploitation more fully, including the Innovation Directorate's role before software is distributed commercially \parencite{icm_datapolicy}.
+\item[Researcher identifiers] \textbf{Red.} Not addressed. ICM's Data Policy defines persistent identifiers but does not itself mandate researcher identifiers such as ORCID \parencite{icm_datapolicy}.
+\item[Data sharing] \textbf{Yellow.} The policy states a preference for open publication of code, models, and data where the choice is the team's own (Section~\ref{sec:model-infra}), consistent with ICM's Data Policy principle of sharing data ``as open as possible, as closed as necessary'' \parencite{icm_datapolicy}, but does not restate that policy's general data-sharing requirement or its exceptions, since those sit with the \dac{}'s separate data-management practice rather than this AI-specific policy.
+\item[Reference to standards] \textbf{Yellow.} The policy references professional and ethical standards extensively, including \acrshort{icmje}, \acrshort{cope}, and the \acrshort{ecoc} (Section~\ref{sec:publishers}), but not domain-specific data or metadata standards.
+\item[Repositories] \textbf{Yellow.} The policy requires code to be kept in the platform's version-controlled GitLab (Section~\ref{sec:iso9001}). ICM's Data Policy states that a list of approved online data repositories will be provided but had not been at the time of drafting \parencite{icm_datapolicy}, so this remains open institute-wide, not only in this policy.
+\item[Preservation] \textbf{Yellow.} Section~\ref{sec:reproducibility} requires archiving models the team builds or fine-tunes so a result can be checked and repeated later. ICM's Data Policy sets the general retention logic, distinguishing active use, archiving, and post-study retention, but this policy does not restate a specific retention period for AI models \parencite{icm_datapolicy}.
+\item[Scope of the policy] \textbf{Green.} Section~\ref{sec:intro} states who the policy covers and the four areas it addresses.
+\item[Research software] \textbf{Green.} Section~\ref{sec:code} sets out ownership, testing, and provenance requirements for AI-assisted code, and Section~\ref{sec:iso9001} ties this to version-controlled storage in the platform's GitLab, the same tool ICM's Data Policy names for hosting code \parencite{icm_datapolicy}.
+\item[Alignment with FAIR Principles] \textbf{Green.} The policy explicitly references the \gls{fair} principles the team already follows (Section~\ref{sec:reproducibility} and Section~\ref{sec:model-infra}).
+\item[Data Management Plan] \textbf{Green.} Section~\ref{sec:reproducibility} ties AI documentation to the project's Data Management Plan, which ICM's Data Policy requires for every project \parencite{icm_datapolicy}.
+\item[Timing of a DMP] \textbf{Green.} The same cross-reference states the DMP is required no later than the project application stage \parencite{icm_datapolicy}.
+\item[Updating of a DMP] \textbf{Green.} The same cross-reference states the DMP must be kept updated \parencite{icm_datapolicy}.
+\item[Data protection] \textbf{Green.} Section~\ref{sec:data} and Section~\ref{sec:law} set out data-protection requirements in detail and link to the GDPR, the \acrshort{cnil}'s guidance, ICM's data protection officer, and, for pseudonymisation specifically, the institute's Identity Manager tool \parencite{icm_datapolicy}.
+\item[Research integrity] \textbf{Green.} Citation integrity (Section~\ref{sec:citations}) and the \acrshort{ecoc} transparency standard applied to computational work (Section~\ref{sec:provenance}) both tie AI use directly to research integrity.
+\item[Licences] \textbf{Green.} Section~\ref{sec:model-infra} ties published code and models to ICM's Data Policy requirement that they carry a distribution and usage licence and be submitted to Software Heritage \parencite{icm_datapolicy}.
+\item[Data citation] \textbf{Green.} Section~\ref{sec:citations} distinguishes AI citation integrity from dataset and software citation, and points to ICM's Data Policy requirement to cite both under the Joint Declaration of Data Citation Principles and the Software Citation Principles \parencite{icm_datapolicy}.
+\end{description}
+
+\section*{Support}
+
+\begin{description}
+\item[Guidance] \textbf{Green.} The policy itself, together with its appendices and its links to \acrshort{rssi}, Inserm, and \acrshort{dsi} contacts, is the guidance provided to help staff comply.
+\item[Costs, funding bodies] \textbf{Yellow.} The \dac{} does not fund external research, but the DAC's AI Perspective and Strategy document, maintained alongside this policy, names what implementing this policy costs in practice, a governed AI environment for sensitive work and a licensing model for coding assistants, as needs from the institute rather than something the policy can meet on its own. Whether those costs will be supported remains an open request rather than a resolved commitment.
+\item[Costs, research-performing organisations] \textbf{Yellow.} The DAC's AI Perspective and Strategy document names a funding and licensing model for coding assistants as something the policy needs from the institute, but this is an open request rather than a resolved commitment.
+\item[Monitoring] \textbf{Yellow.} AI-related incidents and risks are intended to reach the \dac{}'s annual management review alongside service quality and development risk (Section~\ref{sec:iso9001}), but the policy does not set out a specific mechanism for monitoring compliance with its own rules, or rewards or penalties beyond the protection for good-faith incident reports (Section~\ref{sec:wrong}).
+\end{description}
+
+Of the 28 elements scored, 12 rate green, 8 yellow, and 8 red. Several of the green ratings come from cross-referencing ICM's Data Policy \parencite{icm_datapolicy} rather than restating its requirements, for data management plans, licensing, and data and software citation, which is deliberate: this AI-use policy points to where those rules already live instead of duplicating them. What remains red is mostly about the policy document itself, a persistent identifier, registration, open publication, a general definition of research data, and researcher identifiers, none of which this AI-use policy set out to provide.
+
