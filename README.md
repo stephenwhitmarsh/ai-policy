@@ -1,3 +1,5 @@
+> This is the author's copy of the Paris Brain Institute Data Analysis Core (DAC) AI policy. The DAC's official version is maintained at [gitlab.com/icm-institute/dac/ai-policy](https://gitlab.com/icm-institute/dac/ai-policy).
+
 # AI Policy
 
 Source for the Data Analysis Core's AI-use policy, "Responsible use of artificial intelligence". 
