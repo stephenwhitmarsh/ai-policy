@@ -11,7 +11,7 @@ Source for the Data Analysis Core's AI-use policy, "Responsible use of artificia
 
 ## Reading the policy
 
-The current PDF is built automatically by GitLab CI on every commit to the main branch and published at [icm-institute.gitlab.io/dac/ai-policy](https://icm-institute.gitlab.io/dac/ai-policy/).
+The current PDF is built automatically by GitHub Actions on every commit to the main branch and published at [stephenwhitmarsh.github.io/ai-policy](https://stephenwhitmarsh.github.io/ai-policy/).
 
 ## Building
 
